@@ -29,7 +29,7 @@
     "esbuild": "^0.15.18",
     "pdfjs-dist": "4.3.136",
     "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "vitest": "~4.1.8"
   },
   "// deps": "@types/react-dom@^18.2.7 为脚本自动补齐，请勿改动",
   "botPublishConfig": {
