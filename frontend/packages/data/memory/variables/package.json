@@ -48,7 +48,7 @@
     "ahooks": "^3.7.8",
     "classnames": "^2.3.2",
     "dayjs": "^1.11.7",
-    "dompurify": "3.0.8",
+    "dompurify": "3.4.0",
     "immer": "^10.0.3",
     "lodash-es": "^4.17.21",
     "nanoid": "^4.0.2",
@@ -71,7 +71,7 @@
     "react-dom": "~18.2.0",
     "stylelint": "^15.11.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~4.1.8"
   },
   "peerDependencies": {
     "react": ">=18.2.0",
