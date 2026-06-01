@@ -29,7 +29,7 @@
     "immer": "^10.0.3",
     "stylelint": "^15.11.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5",
+    "vitest": "~4.1.8",
     "zustand": "^4.4.7"
   },
   "peerDependencies": {
