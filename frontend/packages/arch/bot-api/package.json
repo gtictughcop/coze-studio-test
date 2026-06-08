@@ -171,7 +171,7 @@
     "debug": "^4.3.4",
     "sucrase": "^3.32.0",
     "tsconfig-paths": "4.1.0",
-    "vitest": "~3.0.5"
+    "vitest": "~4.1.8"
   },
   "// deps": "debug@^4.3.4 为脚本自动补齐，请勿改动"
 }
