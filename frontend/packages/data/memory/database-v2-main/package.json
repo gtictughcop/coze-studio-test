@@ -70,7 +70,7 @@
     "stylelint": "^15.11.0",
     "typescript": "~5.8.2",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~4.1.9"
   },
   "peerDependencies": {
     "react": ">=18.2.0",
